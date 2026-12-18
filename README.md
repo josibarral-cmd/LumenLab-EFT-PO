@@ -14,7 +14,7 @@ Aplicación de escritorio desarrollada en **Java 21**, **JavaFX (patrón MVC)** 
 
 ## Requisitos de Ejecución
 * JDK 21 y Apache NetBeans con soporte Maven.
-* Servidor MySQL / MariaDB (XAMPP) activo en el puerto `3307`.
+* Servidor MySQL / MariaDB (XAMPP) activo en el puerto `3306`.
 * Scene Builder (opcional para visualizar vistas `.fxml`).
 
 ## Instrucciones de Instalación y Prueba
