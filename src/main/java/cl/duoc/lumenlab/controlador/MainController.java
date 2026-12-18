@@ -82,10 +82,10 @@ public class MainController {
     }
 
     private void actualizarResumen() {
-        lblTotal.setText("Registros visibles: " + visibles.size());
+        lblTotal.setText("Total de órdenes: " + registros.size());
         double suma = 0;
-        for (Orden orden : visibles) suma += orden.calcularCosto();
-        lblSuma.setText("Costo estimado visible: " + pesos.format(suma));
+        for (Orden orden : registros) suma += orden.calcularCosto();
+        lblSuma.setText("Costo total: " + pesos.format(suma));
     }
 
     private void cargarDatos() {
