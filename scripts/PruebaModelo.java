@@ -14,6 +14,22 @@ public class PruebaModelo {
         } catch (ValidacionException esperada) {
             System.out.println("Validación de formato: OK");
         }
+
+        try {
+    new Orden3D("ORD-0003", org, "Prueba gramos",
+                EstadoOrden.RECIBIDA, 0, 3);
+    throw new AssertionError("No se validaron los gramos");
+} catch (ValidacionException esperada) {
+    System.out.println("Validación de gramos: OK");
+}
+
+try {
+    new OrdenLaser("ORD-0004", org, "Prueba espesor",
+                   EstadoOrden.RECIBIDA, 200, 0);
+    throw new AssertionError("No se validó el espesor");
+} catch (ValidacionException esperada) {
+    System.out.println("Validación de espesor: OK");
+}
         System.out.println("Polimorfismo y cálculos: OK");
         System.out.println("PRUEBA DE MODELO: OK");
     }
