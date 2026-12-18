@@ -1,8 +1,4 @@
-digraph MER {
-  graph [label="LumenLab - MER para práctica", labelloc=t, fontsize=19, fontname="DejaVu Sans", bgcolor="white", rankdir=LR, pad=0.3];
-  node [shape=plaintext, fontname="DejaVu Sans"];
-  org [label=<
-    <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="8" BGCOLOR="#EFF7F5">
+
     <TR><TD BGCOLOR="#1F6459"><FONT COLOR="white"><B>ORGANIZACION</B></FONT></TD></TR>
     <TR><TD ALIGN="LEFT"><B>id</B> (PK)</TD></TR>
     <TR><TD ALIGN="LEFT">nombre</TD></TR>
