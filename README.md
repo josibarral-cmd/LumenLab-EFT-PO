@@ -7,7 +7,7 @@ Aplicación de escritorio desarrollada en **Java 21**, **JavaFX (patrón MVC)** 
 * **Integrante 2:** vicente coffre
 
 ## Arquitectura y Entregables
-* **Modelo (POO):** Jerarquía abstracta `Orden` con subclases `OrdenImpresion3D` y `OrdenCorteLaser`, aplicando herencia, encapsulamiento y polimorfismo.
+* **Modelo (POO):** Jerarquía abstracta `Orden` con subclases `Orden3D` y `OrdenLaser`, aplicando herencia, encapsulamiento y polimorfismo.
 * **Persistencia (JDBC):** Conexión a base de datos MySQL mediante patrón DAO (`OrdenDAO`, `OrganizacionDAO`) con consultas parametrizadas (`PreparedStatement`) y capa `OrdenRepository`.
 * **Vista y Controlador (JavaFX):** Interfaces gráficas en FXML con hojas de estilo CSS y filtrado dinámico en tiempo real.
 * **Base de Datos:** Script de creación y datos de prueba en `sql/lumenlab_mysql.sql` y Modelo Entidad-Relación en `MER.png`.
