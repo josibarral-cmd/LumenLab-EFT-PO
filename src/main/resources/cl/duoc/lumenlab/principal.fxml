@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="cl.duoc.lumenlab.controlador.MainController" styleClass="base">
+    <top>
+        <VBox spacing="14" styleClass="cabecera">
+            <padding><Insets top="22" right="24" bottom="18" left="24"/></padding>
+            <Label text="LumenLab" styleClass="titulo"/>
+            <Label text="Gestión de prototipos  ·  Ejemplo de estudio EFT" styleClass="subtitulo"/>
+            <HBox spacing="10">
+                <TextField fx:id="txtBusqueda" promptText="Buscar por código u organización" prefWidth="340"/>
+                <ComboBox fx:id="cboTipoFiltro" prefWidth="170" promptText="Filtrar por tipo"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Button text="Actualizar" onAction="#recargar"/>
+            </HBox>
+        </VBox>
+    </top>
+    <center>
+        <VBox spacing="12">
+            <padding><Insets top="18" right="24" bottom="16" left="24"/></padding>
+            <TableView fx:id="tabla" VBox.vgrow="ALWAYS">
+                <placeholder><Label text="No hay órdenes para mostrar"/></placeholder>
+                <columns>
+                    <TableColumn fx:id="colCodigo" text="Código" prefWidth="110"/>
+                    <TableColumn fx:id="colTipo" text="Tipo" prefWidth="125"/>
+                    <TableColumn fx:id="colOrganizacion" text="Organización" prefWidth="180"/>
+                    <TableColumn fx:id="colEstado" text="Estado" prefWidth="115"/>
+                    <TableColumn fx:id="colDescripcion" text="Descripción" prefWidth="260"/>
+                    <TableColumn fx:id="colCosto" text="Costo calculado" prefWidth="150"/>
+                </columns>
+            </TableView>
+            <HBox spacing="9">
+                <Button text="Nueva orden" onAction="#nuevo" styleClass="boton-primario"/>
+                <Button text="Editar seleccionada" onAction="#editar"/>
+                <Button text="Eliminar seleccionada" onAction="#eliminar"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Label fx:id="lblTotal" text="Registros visibles: 0"/>
+                <Label fx:id="lblSuma" text="Costo estimado: $0"/>
+            </HBox>
+        </VBox>
+    </center>
+</BorderPane>

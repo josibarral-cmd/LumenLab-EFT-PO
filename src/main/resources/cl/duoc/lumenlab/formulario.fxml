@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="cl.duoc.lumenlab.controlador.FormularioController" styleClass="base">
+    <center>
+        <ScrollPane fitToWidth="true">
+            <content>
+                <VBox spacing="11">
+                    <padding><Insets top="22" right="26" bottom="22" left="26"/></padding>
+                    <Label text="Datos de la orden" styleClass="titulo-secundario"/>
+                    <Label text="Código único (ORD-0001)"/>
+                    <TextField fx:id="txtCodigo" promptText="ORD-0001"/>
+                    <Label text="Descripción del prototipo"/>
+                    <TextField fx:id="txtDescripcion" promptText="Ej.: Maqueta de exposición"/>
+                    <Label text="Tipo de trabajo"/>
+                    <ComboBox fx:id="cboTipo" maxWidth="Infinity"/>
+                    <Label text="Estado"/>
+                    <ComboBox fx:id="cboEstado" maxWidth="Infinity"/>
+                    <Label text="Organización solicitante"/>
+                    <ComboBox fx:id="cboOrganizacion" maxWidth="Infinity"/>
+                    <CheckBox fx:id="chkNuevaOrganizacion" text="Registrar nueva organización ahora"/>
+                    <VBox fx:id="panelNuevaOrganizacion" spacing="7">
+                        <Label text="Nombre de la nueva organización"/>
+                        <TextField fx:id="txtNombreOrganizacion" promptText="Organización ficticia"/>
+                        <Label text="Contacto (ficticio)"/>
+                        <TextField fx:id="txtContacto" promptText="Correo o teléfono de prueba"/>
+                    </VBox>
+                    <Separator/>
+                    <VBox fx:id="panel3D" spacing="7">
+                        <Label text="Datos de impresión 3D" styleClass="seccion"/>
+                        <Label text="Gramos de material (1 a 5000)"/>
+                        <TextField fx:id="txtGramos" promptText="Ej.: 150"/>
+                        <Label text="Horas de impresión (1 a 500)"/>
+                        <TextField fx:id="txtHoras" promptText="Ej.: 4"/>
+                    </VBox>
+                    <VBox fx:id="panelLaser" spacing="7">
+                        <Label text="Datos de corte láser" styleClass="seccion"/>
+                        <Label text="Longitud de corte en cm (1 a 20000)"/>
+                        <TextField fx:id="txtCentimetros" promptText="Ej.: 250"/>
+                        <Label text="Espesor en mm (0,5 a 30)"/>
+                        <TextField fx:id="txtEspesor" promptText="Ej.: 3"/>
+                    </VBox>
+                </VBox>
+            </content>
+        </ScrollPane>
+    </center>
+    <bottom>
+        <HBox spacing="12" styleClass="pie" alignment="CENTER_RIGHT">
+            <Button text="Cancelar" onAction="#cancelar"/>
+            <Button text="Guardar" onAction="#guardar" styleClass="boton-primario"/>
+        </HBox>
+    </bottom>
+</BorderPane>

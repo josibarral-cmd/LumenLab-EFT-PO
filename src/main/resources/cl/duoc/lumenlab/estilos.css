@@ -1,0 +1,12 @@
+.root, .base { -fx-font-family: "Segoe UI", "Arial"; -fx-font-size: 13px; -fx-background-color: #f4f7f9; }
+.cabecera { -fx-background-color: #e8f3f0; }
+.titulo { -fx-font-weight: bold; -fx-font-size: 29px; -fx-text-fill: #205c53; }
+.titulo-secundario { -fx-font-weight: bold; -fx-font-size: 21px; -fx-text-fill: #205c53; }
+.subtitulo { -fx-text-fill: #56726e; }
+.seccion { -fx-font-weight: bold; -fx-text-fill: #205c53; }
+.button { -fx-padding: 9 16; -fx-background-radius: 6; -fx-cursor: hand; }
+.boton-primario { -fx-background-color: #267468; -fx-text-fill: white; -fx-font-weight: bold; }
+.boton-primario:hover { -fx-background-color: #185a50; }
+.text-field, .combo-box { -fx-pref-height: 35; }
+.table-view { -fx-background-color: white; -fx-border-color: #dce7e4; }
+.pie { -fx-background-color: #e8f3f0; -fx-padding: 16 24; }
