@@ -3,6 +3,7 @@ package cl.duoc.lumenlab.controlador;
 import cl.duoc.lumenlab.App;
 import cl.duoc.lumenlab.datos.OrdenDaoMySQL;
 import cl.duoc.lumenlab.datos.OrganizacionDaoMySQL;
+import cl.duoc.lumenlab.modelo.EstadoOrden;
 import cl.duoc.lumenlab.modelo.Orden;
 import cl.duoc.lumenlab.repositorio.OrdenRepository;
 import java.io.IOException;
@@ -102,12 +103,20 @@ public class MainController {
     @FXML private void editar() {
         Orden actual = tabla.getSelectionModel().getSelectedItem();
         if (actual == null) { mostrarError("Selecciona una orden para editar."); return; }
+        if (actual.getEstado() == EstadoOrden.FINALIZADA) {
+            mostrarError("No se puede editar una orden finalizada.");
+            return;
+        }
         abrirFormulario(actual);
     }
 
     @FXML private void eliminar() {
         Orden actual = tabla.getSelectionModel().getSelectedItem();
         if (actual == null) { mostrarError("Selecciona una orden para eliminar."); return; }
+        if (actual.getEstado() == EstadoOrden.FINALIZADA) {
+            mostrarError("No se puede eliminar una orden finalizada.");
+            return;
+        }
         Alert confirmar = new Alert(Alert.AlertType.CONFIRMATION,
                 "¿Eliminar la orden " + actual.getCodigo() + "?", ButtonType.YES, ButtonType.NO);
         if (confirmar.showAndWait().orElse(ButtonType.NO) != ButtonType.YES) return;
