@@ -4,7 +4,7 @@ Aplicación de escritorio desarrollada en **Java 21**, **JavaFX (patrón MVC)** 
 
 ## Integrantes
 * **Integrante 1:** jose ibarra luan
-* **Integrante 2:** vicente coffre
+* **Integrante 2:** (vicente coffre)
 
 ## Arquitectura y Entregables
 * **Modelo (POO):** Jerarquía abstracta `Orden` con subclases `OrdenImpresion3D` y `OrdenCorteLaser`, aplicando herencia, encapsulamiento y polimorfismo.
